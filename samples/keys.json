@@ -1,0 +1,5 @@
+{
+  "note": "The original JIG's public DEMO keys. Never trust them for anything real.",
+  "engine": "ed25519:2efab4da76f8e2ebb40bf4c426dcf640286efd52fb46059b28662344e9569f56",
+  "author": "ed25519:74ea3b0f6c85df45d83524fae876d6f435d0941cd95cde60851b397e2aa2ce8d"
+}

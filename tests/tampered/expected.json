@@ -1,0 +1,114 @@
+{
+  "cases": {
+    "approval_moved": {
+      "code": "E_AUTH_INVALID",
+      "seq": 8
+    },
+    "bad_reference": {
+      "code": "E_CHAIN_FORMAT",
+      "seq": 3
+    },
+    "capsule_deleted": {
+      "code": "E_STORE_MISSING",
+      "seq": 4
+    },
+    "capsule_edited": {
+      "code": "E_ID_MISMATCH",
+      "seq": 3
+    },
+    "capsule_garbage": {
+      "code": "E_JSON_INVALID",
+      "seq": 3
+    },
+    "capsule_resigned": {
+      "code": "E_SIG_INVALID",
+      "seq": 3
+    },
+    "capsule_unknown_type": {
+      "code": "E_TYPE_UNKNOWN",
+      "seq": 10
+    },
+    "capsule_wrong_version": {
+      "code": "E_VERSION",
+      "seq": 10
+    },
+    "clean": {
+      "code": null,
+      "seq": null
+    },
+    "deleted": {
+      "code": "E_CHAIN_SEQ",
+      "seq": 4
+    },
+    "double_observe": {
+      "code": "E_DUPLICATE_OBSERVATION",
+      "seq": 10
+    },
+    "edited": {
+      "code": "E_CHAIN_HASH",
+      "seq": 6
+    },
+    "edited_rehashed": {
+      "code": "E_CHAIN_SIG",
+      "seq": 6
+    },
+    "edited_resigned": {
+      "code": "E_CHAIN_PREV",
+      "seq": 7
+    },
+    "engine_adds_author": {
+      "code": "E_AUTHOR_UNTRUSTED",
+      "seq": 10
+    },
+    "forged_approval": {
+      "code": "E_AUTH_INVALID",
+      "seq": 10
+    },
+    "inserted": {
+      "code": "E_CHAIN_SEQ",
+      "seq": 4
+    },
+    "noncanonical": {
+      "code": "E_CHAIN_FORMAT",
+      "seq": 2
+    },
+    "observation_edited": {
+      "code": "E_ID_MISMATCH",
+      "seq": 6
+    },
+    "rechained_to_approval": {
+      "code": "E_AUTH_INVALID",
+      "seq": 9
+    },
+    "reordered": {
+      "code": "E_CHAIN_SEQ",
+      "seq": 4
+    },
+    "rewritten": {
+      "anchor": "jig-anchor:1:9:sha256:45b1680afe6c2f60a354486850536cef7c67468b6c2570aa27ddc4ca798e7fe5",
+      "code": "E_ANCHOR_MISMATCH",
+      "seq": 9
+    },
+    "second_genesis": {
+      "code": "E_GENESIS",
+      "seq": 10
+    },
+    "torn_tail": {
+      "code": "E_TORN_TAIL",
+      "seq": 10
+    },
+    "truncated": {
+      "anchor": "jig-anchor:1:9:sha256:45b1680afe6c2f60a354486850536cef7c67468b6c2570aa27ddc4ca798e7fe5",
+      "code": "E_ANCHOR_MISMATCH",
+      "seq": 9
+    },
+    "untrusted_capsule": {
+      "code": "E_AUTHOR_UNTRUSTED",
+      "seq": 10
+    }
+  },
+  "keys": {
+    "author": "ed25519:8a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c",
+    "engine": "ed25519:ed4928c628d1c2c6eae90338905995612959273a5c63f93636c14614ac8737d1"
+  }
+}
